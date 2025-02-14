@@ -9,3 +9,5 @@ This will contain a list of activities and projects that fall under my responsib
 4. Lake Erie phase III
 5. Babcock wave overtopping forecast
 6. Operational model
+
+# External activities
