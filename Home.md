@@ -19,7 +19,7 @@ This contains a list of activities and projects that fall/have fallen under my r
 10. [WRF](wrf)
 
 # External activities
-1. UK-FVCOM code repository
+1. [UK-FVCOM](#FVCOM Code) code repository
 2. UK-FVCOM email list
 
 # Contacts and collaborators
