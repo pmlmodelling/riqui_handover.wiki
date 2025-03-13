@@ -1,0 +1,1 @@
+I have updated WRF to the latest code to run with the operational model. I have tested the setup in Scylla. You can find all the information on its compilation and testing [here](https://github.com/pmlmodelling/WRF_installation)
