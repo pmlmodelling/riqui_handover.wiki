@@ -31,7 +31,7 @@ PML has historically maintained a fork of [FVCOM](https://github.com/FVCOM-GitHu
 1. [Spain](##Spain)
 2. FVCOM
 3. Plymouth
-4. [UK](##UK_contacts)
+4. [UK](##UK-contacts)
 5. Europe
 
 
@@ -43,4 +43,10 @@ PML has historically maintained a fork of [FVCOM](https://github.com/FVCOM-GitHu
 ## Spain
 I have worked mostly with staff at IEO Coruña (Manuel Villareal) and CSIC Vigo (Des Barton and Miguel Gil Coto).
 In [MyCoast](WCOOF) project we worked with AZTI staff (Julien Mader, Luis Ferrer) and others from INTECMAR (Pedro Montero) and Galicia's HPC service [Cesga](https://www.cesga.es/en/home-2/)(Pablo Carracedo) and consultancy NOLOGIN (Marcos García Sotillo)
+
+## UK-contacts
+Most of my contacts are shared within the group and have included people from NOC, Marine Scotland, CEH, Southampton. The few contacts that might not have worked with others in the group are:
+
+Simon Boxal - University of Southampton. He has provided data from the students annual field work in the Tamar. 
+
 
