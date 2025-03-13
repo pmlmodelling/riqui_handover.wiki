@@ -26,19 +26,16 @@ This contains a list of activities and projects that fall/have fallen under my r
 PML has historically maintained a fork of [FVCOM](https://github.com/FVCOM-GitHub/FVCOM) with the addition of the FABM coupler in the public git repository [UK-FVCOM](https://github.com/UK-FVCOM-Usergroup). Periodically UMASSD releases new FVCOM releases and we keep a [fork](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/tree/FVCOM_v5_dev) of their repository. Over the years, the UK-FVCOM code base (badly named as it now has had contributions from other groups in Europe) has accumulated fixes that have not made it to the official code. We tend to spend several days doing a massive meld of the new official release with our modified previous version if a merge pull request doesn't work. Then we add support for [FABM](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/tree/FVCOM-FABM_v5_dev) in the same way.  The repository also has a [wiki](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/wiki) on how to use/setup FVCOM with a few users' examples and summaries of FVCOM workshops held over the years. 
 
 ### FVCOM-email-list 
-We setup a emailing list with [JISCMAIL](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/wiki/mailing-list)
+We have setup a emailing list with [JISCMAIL](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/wiki/mailing-list). Rory (Marine Scotland),Simon Waldman (HW), and myself are administrators.
 
 
 # Contacts and collaborators
+Grouped by theme/country/continent with no apparent logic. 
 1. [Spain](##Spain)
-2. FVCOM
-3. Plymouth
+2. [FVCOM](##FVCOM)
+3. [Plymouth](##Plymouth)
 4. [UK](##UK-contacts)
-5. Europe
-
-
-
-
+5. [Europe] (##Europe)
 
 
 
@@ -49,6 +46,8 @@ In [MyCoast](WCOOF) project we worked with AZTI staff (Julien Mader, Luis Ferrer
 ## UK-contacts
 Most of my contacts are shared within the group and have included people from NOC, Marine Scotland, CEH, Southampton. The few contacts that might not have worked with others in the group are:
 
-Simon Boxal - University of Southampton. He has provided data from the students annual field work in the Tamar. 
+* Simon Boxal - University of Southampton. He has provided data from the students' annual field work in the Tamar. I helped with a final year student project in the Tamar. 
+* Dimitry Aleynik - OBAN, very experienced FVCOM user.
+* Phil Hosegood - University of Plymouth, Physical oceanographer. I have co-supervised a couple of PhD students with him. Worked together in WaveHUB. 
 
 
