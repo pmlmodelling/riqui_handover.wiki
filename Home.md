@@ -1,4 +1,4 @@
-Welcome to the riqui_handover wiki!
+## Welcome to the riqui_handover wiki!
 
 
 This contains a list of activities and projects that fall/have fallen under my responsibility
@@ -23,7 +23,7 @@ This contains a list of activities and projects that fall/have fallen under my r
 2. UK-FVCOM email list
 
 ## UK-FVCOM 
-PML has historically maintained a fork of FVCOM with the addition of the FABM coupler.
+PML has historically maintained a fork of [FVCOM](https://github.com/FVCOM-GitHub/FVCOM) with the addition of the FABM coupler in the public git repository [UK-FVCOM](https://github.com/UK-FVCOM-Usergroup).
 
 
 
