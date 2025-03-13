@@ -8,14 +8,14 @@ This contains a list of activities and projects that fall/have fallen under my r
 
 # Project for which I am responsible for
 1. [AgZero](Agzero)
-2. [WCOOF](WCOOF)  Data management
+2. WCOOF [Data management](PML_DM)
 3. ARF  [divERSEM](divERSEM)
 4. [Lake Erie ](Lake_Erie ) phase III
-5. Babcock wave overtopping forecast
-6. Operational model
-7. SeaCURE
-8. Equify
-9. Trawling
+5. [Babcock wave overtopping forecast](Babcock)
+6. [Operational model](WCOOF)
+7. [SeaCURE](SeaCure)
+8. [Equify](Equify)
+9. [Trawling](Trawling)
 
 # External activities
 1. UK-FVCOM code repository
