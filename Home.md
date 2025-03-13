@@ -19,18 +19,23 @@ This contains a list of activities and projects that fall/have fallen under my r
 10. [WRF](wrf)
 
 # External activities
-1. [UK-FVCOM](#FVCOM_Code) code repository
+1. [UK-FVCOM](##UK-FVCOM) code repository
 2. UK-FVCOM email list
 
 # Contacts and collaborators
-1. [Spain](#Spain)
+1. [Spain](##Spain)
 2. FVCOM
 3. Plymouth
-4. [UK](UK_contacts)
+4. [UK](##UK_contacts)
 5. Europe
 
 
-#Spain
+
+
+
+
+
+## Spain
 I have worked mostly with staff at IEO Coruña (Manuel Villareal) and CSIC Vigo (Des Barton and Miguel Gil Coto).
 In [MyCoast](WCOOF) project we worked with AZTI staff (Julien Mader, Luis Ferrer) and others from INTECMAR (Pedro Montero) and Galicia's HPC service [Cesga](https://www.cesga.es/en/home-2/)(Pablo Carracedo) and consultancy NOLOGIN (Marcos García Sotillo)
 
