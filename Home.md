@@ -35,7 +35,7 @@ Grouped by theme/country/continent with no apparent logic.
 2. [FVCOM](##FVCOM)
 3. [Plymouth](##Plymouth)
 4. [UK](##UK-contacts)
-5. [Europe] (##Europe)
+5. [Europe](##Europe)
 
 
 
@@ -69,3 +69,5 @@ I have worked with a few people from Plymouth Uni. The most relevant are:
 
 Marine Institute - They were partners in MyCoast and PRiMROSE Interreg projects (Tomasz Dabrowski). 
 Francisco Campuzano (ROMS modeller) from [COLAB Atlantic](https://colabatlantic.com/)
+Trine Dale from  NIVA for fish aquaculture and toxicology
+Paul van den Brink Wageningen University for ecotoxicology.
