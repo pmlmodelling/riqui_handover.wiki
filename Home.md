@@ -43,11 +43,29 @@ Grouped by theme/country/continent with no apparent logic.
 I have worked mostly with staff at IEO Coruña (Manuel Villareal) and CSIC Vigo (Des Barton and Miguel Gil Coto).
 In [MyCoast](WCOOF) project we worked with AZTI staff (Julien Mader, Luis Ferrer) and others from INTECMAR (Pedro Montero) and Galicia's HPC service [Cesga](https://www.cesga.es/en/home-2/)(Pablo Carracedo) and consultancy NOLOGIN (Marcos García Sotillo)
 
+## FVCOM
+Mostly members of Chen's group (Changshen Chen, Lu Wang, Siqi Li, Geoffrey Cowles)
+Further afield:
+Mike B (previous PML employee) and others in Akvaplan, Norway
+Mark Rowe, Spencer Gardner, Chenfu Huang from Laker Erie project [GLERL](https://www.glerl.noaa.gov/)
+Karsten Lettmann (Universitaet Oldenburg)
+
+
 ## UK-contacts
 Most of my contacts are shared within the group and have included people from NOC, Marine Scotland, CEH, Southampton. The few contacts that might not have worked with others in the group are:
 
 * Simon Boxal - University of Southampton. He has provided data from the students' annual field work in the Tamar. I helped with a final year student project in the Tamar. 
 * Dimitry Aleynik - OBAN, very experienced FVCOM user.
+
+## Plymouth
+I have worked with a few people from Plymouth Uni. The most relevant are:
+
 * Phil Hosegood - University of Plymouth, Physical oceanographer. I have co-supervised a couple of PhD students with him. Worked together in WaveHUB. 
+* Simon Usher - Chemistry. Involved in quite a few PML cruises. He has lent instrumentation for AgZero sampling. 
+* Nicola Foster - Ecologists. Lead PI in the Maldives NERC large grant. 
+* Richard Thompson - worked with him in the Tyreloss project on tyre microparticles and on the MRP Research group.
 
+## Europe
 
+Marine Institute - They were partners in MyCoast and PRiMROSE Interreg projects (Tomasz Dabrowski). 
+Francisco Campuzano (ROMS modeller) from [COLAB Atlantic](https://colabatlantic.com/)
