@@ -19,12 +19,14 @@ This contains a list of activities and projects that fall/have fallen under my r
 10. [WRF](wrf)
 
 # External activities
-1. [UK-FVCOM](##UK-FVCOM) code repository
-2. UK-FVCOM email list
+1. [UK-FVCOM](###UK-FVCOM) code repository
+2. UK-FVCOM [email](###FVCOM-email-list) list
 
-## UK-FVCOM 
-PML has historically maintained a fork of [FVCOM](https://github.com/FVCOM-GitHub/FVCOM) with the addition of the FABM coupler in the public git repository [UK-FVCOM](https://github.com/UK-FVCOM-Usergroup).
+### UK-FVCOM 
+PML has historically maintained a fork of [FVCOM](https://github.com/FVCOM-GitHub/FVCOM) with the addition of the FABM coupler in the public git repository [UK-FVCOM](https://github.com/UK-FVCOM-Usergroup). Periodically UMASSD releases new FVCOM releases and we keep a [fork](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/tree/FVCOM_v5_dev) of their repository. Over the years, the UK-FVCOM code base (badly named as it now has had contributions from other groups in Europe) has accumulated fixes that have not made it to the official code. We tend to spend several days doing a massive meld of the new official release with our modified previous version if a merge pull request doesn't work. Then we add support for [FABM](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/tree/FVCOM-FABM_v5_dev) in the same way.  The repository also has a [wiki](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/wiki) on how to use/setup FVCOM with a few users' examples and summaries of FVCOM workshops held over the years. 
 
+### FVCOM-email-list 
+We setup a emailing list with [JISCMAIL](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/wiki/mailing-list)
 
 
 # Contacts and collaborators
