@@ -8,6 +8,7 @@ The Research directory has my work organised in:
 * Papers - original files of papers I have written/co-authored
 * Students - theses I have co-supervised or evaluated. Proposals for visiting students.
 * talks/conferences/Posters - presentations/Posters I have given
+* Instrumentation - information about kit I have used/owned over the years at PML for oceanographic research
 
 The PML directory has information on all things relevant to working at PML, from PDRs to Researchfish and my CVs. 
 
