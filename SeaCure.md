@@ -12,7 +12,7 @@ My files on the project can be found here [SeaCure](https://pmlacuk-my.sharepoin
 ## Deliverables
 
 * MRV document was written and delivered to DESNZ in time . 
-* MRV workshop was organised 
-
+* MRV workshop was organised. I attended and a paper was written ()
+* Summary of observational campaign conducted in September 2023 in Weymouth was written up and submitted in time. The scripts used to process and generate the plots in the document can be found [here](https://gitlab.rsg.pml.ac.uk/fvcom/seacure-data) and in my local network area `/data/proteus1/backup/rito/Data/SeaCure/`
  
 
