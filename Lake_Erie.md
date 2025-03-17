@@ -6,7 +6,7 @@ As part of the project we implemented ERSEM in the FVCOM setup for Lake Erie (ph
 ## Code
 For this project we maintain two versions of ERSEM in GitHUB. One version contains the final [__delivered__](https://github.com/pmlmodelling/ersem_lake_erie) code to GLERL. It is a private repository we share with NOAA's team and includes the ERSEM code, setup files for PyFABM, 1D GOTM-ERSEM, FVCOM and ERSEM. It also includes analysis/plotting scripts that were used for generating the final report. 
 
-The development ERSEM code is shared with the [divERSEM](divERSEM) as both projects are funding the implementation of DRAMA concepts into the new **ERSEM**. The code can be found [here](https://github.com/pmlmodelling/ersem-dev/tree/lake_erie).
+The development ERSEM code is shared with the [divERSEM](divERSEM) project as both are co-funding the implementation of DRAMA concepts into the new **ERSEM**. The code can be found [here](https://github.com/pmlmodelling/ersem-dev/tree/lake_erie).
 
 I have written the final report in latex for phase I-II. The files can be found in ` /data/proteus1/backup/rito/research/Projects/2021-LakeErie/` and `2023-LakeErie`. 
 
