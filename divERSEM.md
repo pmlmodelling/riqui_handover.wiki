@@ -5,7 +5,7 @@ ARF 2024-2025 PML funded project to implement DRAMA descriptions of Metazoa, mix
 Repository with divERSEM code and implementation at L4. One presentation to the board of trustees (scheduled for end of March) and one draft manuscript with 1D GOTM-divERSEM by end of 2025.
 
 # Code 
-ERSEM code is in [GITHUB](https://github.com/pmlmodelling/ersem-dev/tree/divERSEM) (or will be!).
+ERSEM code is in [GITHUB](https://github.com/pmlmodelling/ersem-dev/tree/divERSEM) (or will be!). At present most of the development is shared with Lake Erie project and it is included in its GitHUB [repository](https://github.com/pmlmodelling/ersem-dev/tree/lake_erie).
 PyFABM implementation to check parameters and simulation flask or L4 surface only setup is in [PML GITHUB](https://github.com/pmlmodelling/PyFABM)
 
 ## Progress
