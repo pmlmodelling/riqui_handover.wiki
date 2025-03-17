@@ -54,10 +54,13 @@ Further afield:
 
 
 ## UK-contacts
-Most of my contacts are shared within the group and have included people from NOC, Marine Scotland, CEH, Southampton. The few contacts that might not have worked with others in the group are:
+Most of my contacts are shared within the group and have included people from NOC, Marine Scotland, CEH, Southampton, Exeter University. The few contacts that might not have worked with others in the group are:
 
-* Simon Boxal - University of Southampton. He has provided data from the students' annual field work in the Tamar. I helped with a final year student project in the Tamar. 
 * Dimitry Aleynik - OBAN, very experienced FVCOM user.
+* Marine Scotland:  Alejandro Gallardo and Rory Murray. Collaborated on FVCOM work generally (supporting FVCOM-ERSEM implementations) and within MyCOAST. They are also partners in [EQUIFY](Equify)
+* Southampton University In the context of NERC project ESPA. Robert Nichols from SOC was the PI. Judith Wolf from NOC was the UK lead.
+* Simon Boxal - University of Southampton. He has provided data from the students' annual field work in the Tamar. I helped with a final year student project in the Tamar. 
+* Exeter University Peter Challenor is Victoria TM lead supervisor. Ross Brown (ecotoxicology) - we collaborated in SWEEP project.
 
 ## Plymouth
 I have worked with a few people from Plymouth Uni. The most relevant are:
