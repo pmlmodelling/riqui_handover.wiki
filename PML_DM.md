@@ -18,4 +18,4 @@ Presentation to PML (as a single seminar or as part of other events such as ERC 
 
 ## Progress
 
-L4 data hasn't properly made it into ERDDAP service, nor has the profiling buoy become operational. 
+L4 data hasn't properly made it into ERDDAP service, nor has the profiling buoy become operational. So those tasks have not happened. Scripts for organising WRF and FVCOM outputs have been written but are yet to be fully used. As far as I know they haven't been converted into ROSE suites. The FVCOM gridded model output has been tested in the data portal but final release is awaiting re-organisation of the model results. Similarly, WRF output ingestion into the data portal is awaiting consolidation. 
