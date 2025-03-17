@@ -7,3 +7,9 @@ Repository with divERSEM code and implementation at L4. One presentation to the 
 # Code 
 ERSEM code is in [GITHUB](https://github.com/pmlmodelling/ersem-dev/tree/divERSEM) (or will be!).
 PyFABM implementation to check parameters and simulation flask or L4 surface only setup is in [PML GITHUB](https://github.com/pmlmodelling/PyFABM)
+
+## Progress
+
+We have finished implementing the primary producer and zooplankton DRAMA concepts into ERSEM. We are still missing a full description of mixoplankton, although most of the necessary code is there in the primary producer and zooplankton code. 
+
+We have only just started on searching for the parameterisation of the main functional groups to be included in an L4 implementation. We held a meeting with WCO plankton experts (Clair, Angus and Elaine) and have narrowed down the ecosystem description to 10 potential functional groups. A preliminary list of required parameters has been shared with them as an excel file. 
