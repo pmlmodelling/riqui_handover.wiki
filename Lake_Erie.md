@@ -12,3 +12,5 @@ I have written the final report in latex for phase I-II. The files can be found 
 
 ## Deliverables
 The deliverables are written into the project proposal which can be found in my [OneDrive](https://pmlacuk-my.sharepoint.com/:w:/r/personal/rito_pml_ac_uk/Documents/Proposals/2021-LakeErie/2024/Lake%20145025-24-0079%20%20u%20drive%20SCOPE%20To%20PML%20.docx?d=wc2845dd5714b72a79e274746d4e04039&csf=1&web=1&e=4gufeZ)
+
+We aim to update Mark Rowe every 3 months and organise online meetings as required. The final deliverables are a presentation of the work done within the project and a report. Additionally we provide all the setup files used in the simulations, including those that they provided us with, analysis and plotting scripts. We also support them in setting up FVCOM-ERSEM in their own HPC in order to replicate our simulations and results as described in the final report. The first [Lake Erie report](https://pmlacuk-my.sharepoint.com/:b:/r/personal/rito_pml_ac_uk/Documents/Projects/2021-LakeErie/lake_erie_report.pdf?csf=1&web=1&e=TnXUiH) from phase I gives a step-by-step description of downloading and installing FVCOM-FABM-ERSEM. 
