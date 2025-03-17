@@ -40,15 +40,17 @@ Grouped by theme/country/continent with no apparent logic.
 
 
 ## Spain
+
 I have worked mostly with staff at IEO Coruña (Manuel Villareal) and CSIC Vigo (Des Barton and Miguel Gil Coto).
 In [MyCoast](WCOOF) project we worked with AZTI staff (Julien Mader, Luis Ferrer) and others from INTECMAR (Pedro Montero) and Galicia's HPC service [Cesga](https://www.cesga.es/en/home-2/)(Pablo Carracedo) and consultancy NOLOGIN (Marcos García Sotillo)
 
 ## FVCOM
+
 Mostly members of Chen's group (Changshen Chen, Lu Wang, Siqi Li, Geoffrey Cowles)
 Further afield:
-Mike B (previous PML employee) and others in Akvaplan, Norway
-Mark Rowe, Spencer Gardner, Chenfu Huang from Laker Erie project [GLERL](https://www.glerl.noaa.gov/)
-Karsten Lettmann (Universitaet Oldenburg)
+* Mike B (previous PML employee) and others in Akvaplan, Norway
+* Mark Rowe, Spencer Gardner, Chenfu Huang from Laker Erie project [GLERL](https://www.glerl.noaa.gov/)
+* Karsten Lettmann (Universitaet Oldenburg)
 
 
 ## UK-contacts
@@ -67,7 +69,7 @@ I have worked with a few people from Plymouth Uni. The most relevant are:
 
 ## Europe
 
-Marine Institute - They were partners in MyCoast and PRiMROSE Interreg projects (Tomasz Dabrowski). 
-Francisco Campuzano (ROMS modeller) from [COLAB Atlantic](https://colabatlantic.com/)
-Trine Dale from  NIVA for fish aquaculture and toxicology
-Paul van den Brink Wageningen University for ecotoxicology.
+* Marine Institute - They were partners in MyCoast and PRiMROSE Interreg projects (Tomasz Dabrowski). 
+* Francisco Campuzano (ROMS modeller) from [COLAB Atlantic](https://colabatlantic.com/)
+* Trine Dale from  NIVA for fish aquaculture and toxicology
+* Paul van den Brink Wageningen University for ecotoxicology.
