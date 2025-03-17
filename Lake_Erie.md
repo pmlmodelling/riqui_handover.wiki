@@ -9,3 +9,6 @@ For this project we maintain two versions of ERSEM in GitHUB. One version contai
 The development ERSEM code is shared with the [divERSEM](divERSEM) as both projects are funding the implementation of DRAMA concepts into the new **ERSEM**. The code can be found [here](https://github.com/pmlmodelling/ersem-dev/tree/lake_erie).
 
 I have written the final report in latex for phase I-II. The files can be found in ` /data/proteus1/backup/rito/research/Projects/2021-LakeErie/` and `2023-LakeErie`. 
+
+## Deliverables
+The deliverables are written into the project proposal which can be found in my [OneDrive](https://pmlacuk-my.sharepoint.com/:w:/r/personal/rito_pml_ac_uk/Documents/Proposals/2021-LakeErie/2024/Lake%20145025-24-0079%20%20u%20drive%20SCOPE%20To%20PML%20.docx?d=wc2845dd5714b72a79e274746d4e04039&csf=1&web=1&e=4gufeZ)
