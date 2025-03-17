@@ -31,11 +31,11 @@ We have setup a emailing list with [JISCMAIL](https://github.com/UK-FVCOM-Usergr
 
 # Contacts and collaborators
 Grouped by theme/country/continent with no apparent logic. 
-1. [Spain](##Spain)
-2. [FVCOM](##FVCOM)
-3. [Plymouth](##Plymouth)
-4. [UK](##UK-contacts)
-5. [Europe](##Europe)
+1. [Spain](#Spain)
+2. [FVCOM](#FVCOM)
+3. [Plymouth](#Plymouth)
+4. [UK](#UK-contacts)
+5. [Europe](#Europe)
 
 
 
