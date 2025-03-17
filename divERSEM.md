@@ -10,6 +10,6 @@ PyFABM implementation to check parameters and simulation flask or L4 surface onl
 
 ## Progress
 
-We have finished implementing the primary producer and zooplankton DRAMA concepts into ERSEM. We are still missing a full description of mixoplankton, although most of the necessary code is there in the primary producer and zooplankton code. 
+We have finished implementing the primary producer and zooplankton DRAMA concepts into ERSEM. We are still missing a full description of mixoplankton, although most of the necessary code is there in the primary producer and zooplankton code. The code compiles and has been tested in both GOTM and pyFABM for both mass conservation and FABM `repairs`. Note that the zooplankton code is not mass conserving because although it is coded as _fixed stoichiometry_ the C/P ratio is temperature dependent (see the code for details or ask Kevin!). 
 
 We have only just started on searching for the parameterisation of the main functional groups to be included in an L4 implementation. We held a meeting with WCO plankton experts (Clair, Angus and Elaine) and have narrowed down the ecosystem description to 10 potential functional groups. A preliminary list of required parameters has been shared with them as an excel file. 
