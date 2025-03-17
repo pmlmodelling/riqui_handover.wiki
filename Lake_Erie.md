@@ -1,6 +1,11 @@
 # Project description
 This project started in 2022 as a collaboration between PML and the Great Lakes Environmental Research Laboratory (GLERL) of NOAA in the US. The aim is to support NOAA in the implementation of an operational HAB forecast biogeochemical model for Lake Erie. It has been running on one year contracts since then. We are currently in the delivery part of phase III and are working on the definition of phase IV. 
 
-As part of the project we implemented ERSEM in the FVCOM setup for Lake Erie (phase I) and developed a **DRAMA** based model of Mycrocystis (phase II). In phase III we are adding a new DRAMA diatom and DRAMA predator to ERSEM in addition to extending the simulations for lake Erie to include 2017-2020. We will setup ERSEM (divERSEM) in lake Erie with 3 Microcystis strains, 1 diatom and 1 predator. Presently, Helen, Kevin, Molly and myself are involved in the project. 
+As part of the project we implemented ERSEM in the FVCOM setup for Lake Erie (phase **I**) and developed a **DRAMA** based model of Mycrocystis (phase **II**). In phase **III** we are adding a new DRAMA diatom and DRAMA predator to ERSEM in addition to extending the simulations for lake Erie to include 2017-2020. We will setup ERSEM (divERSEM) in lake Erie with 3 Microcystis strains, 1 diatom and 1 predator. Presently, Helen, Kevin, Molly and myself are involved in the project. 
 
 ## Code
+For this project we maintain two versions of ERSEM in GitHUB. One version contains the final [__delivered__](https://github.com/pmlmodelling/ersem_lake_erie) code to GLERL. It is a private repository we share with NOAA's team and includes the ERSEM code, setup files for PyFABM, 1D GOTM-ERSEM, FVCOM and ERSEM. It also includes analysis/plotting scripts that were used for generating the final report. 
+
+The development ERSEM code is shared with the [divERSEM](divERSEM) as both projects are funding the implementation of DRAMA concepts into the new **ERSEM**. The code can be found [here](https://github.com/pmlmodelling/ersem-dev/tree/lake_erie).
+
+I have written the final report in latex for phase I-II. The files can be found in ` /data/proteus1/backup/rito/research/Projects/2021-LakeErie/` and `2023-LakeErie`. 
