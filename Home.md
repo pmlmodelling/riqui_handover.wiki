@@ -4,7 +4,8 @@
 This contains a list of activities and projects that fall/have fallen under my responsibility
 
 # Table of contents
-1. [Overview](Overview)
+
+0. [Overview](Overview)
 
 # Project for which I am responsible for
 1. [AgZero](Agzero)
